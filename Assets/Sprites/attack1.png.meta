@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 6d31d07de4a1bc14c93a1d508acc8293
+guid: 15f25ca3b1ab9b741a8bc63d161556c3
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -750,7 +750,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 51797c6bc0fad7147b8f1131ea7c87be
+    spriteID: 6c10eb245cf9d5b489f71a0830b5f7dd
     internalID: 0
     vertices: []
     indices: 
